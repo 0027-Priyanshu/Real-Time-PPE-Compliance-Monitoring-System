@@ -29,3 +29,7 @@ ai-worker/__pycache__/
 ai-worker/.env
 ai-worker/snapshots/
 *.pyc
+
+# AI model weights - kept locally, not uploaded to GitHub
+ai-worker/models/buffalo_l/1k3d68.onnx
+ai-worker/models/buffalo_l/w600k_r50.onnx
