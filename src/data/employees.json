@@ -1,0 +1,93 @@
+[
+  {
+    "id": "EMP-1001",
+    "name": "Marcus Vance",
+    "department": "Assembly Line A",
+    "designation": "Senior Technician",
+    "email": "m.vance@factory.com",
+    "phone": "+1 (555) 234-5678",
+    "joiningDate": "2023-03-15",
+    "status": "Active",
+    "photo": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=250",
+    "ppeCompliance": "100%",
+    "registeredFace": true
+  },
+  {
+    "id": "EMP-1002",
+    "name": "Sarah Connor",
+    "department": "Fabrication Yard",
+    "designation": "Welding Specialist",
+    "email": "s.connor@factory.com",
+    "phone": "+1 (555) 876-5432",
+    "joiningDate": "2022-11-01",
+    "status": "Active",
+    "photo": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=250",
+    "ppeCompliance": "94%",
+    "registeredFace": true
+  },
+  {
+    "id": "EMP-1003",
+    "name": "David Miller",
+    "department": "Warehouse 4",
+    "designation": "Forklift Operator",
+    "email": "d.miller@factory.com",
+    "phone": "+1 (555) 345-6789",
+    "joiningDate": "2024-01-10",
+    "status": "Active",
+    "photo": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=250",
+    "ppeCompliance": "82%",
+    "registeredFace": true
+  },
+  {
+    "id": "EMP-1004",
+    "name": "Elena Rostova",
+    "department": "Chemical Processing",
+    "designation": "Safety Officer",
+    "email": "e.rostova@factory.com",
+    "phone": "+1 (555) 901-2345",
+    "joiningDate": "2021-06-20",
+    "status": "Active",
+    "photo": "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&q=80&w=250",
+    "ppeCompliance": "98%",
+    "registeredFace": true
+  },
+  {
+    "id": "EMP-1005",
+    "name": "Robert Chen",
+    "department": "Maintenance B",
+    "designation": "Electrician Lead",
+    "email": "r.chen@factory.com",
+    "phone": "+1 (555) 456-7890",
+    "joiningDate": "2023-08-05",
+    "status": "Active",
+    "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=250",
+    "ppeCompliance": "78%",
+    "registeredFace": true
+  },
+  {
+    "id": "EMP-1006",
+    "name": "Jessica Taylor",
+    "department": "Assembly Line A",
+    "designation": "Quality Inspector",
+    "email": "j.taylor@factory.com",
+    "phone": "+1 (555) 678-9012",
+    "joiningDate": "2023-09-12",
+    "status": "On Leave",
+    "photo": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=250",
+    "ppeCompliance": "95%",
+    "registeredFace": true
+  },
+  {
+    "id": "EMP-1007",
+    "name": "Carlos Gomez",
+    "department": "Heavy Machining",
+    "designation": "CNC Operator",
+    "email": "c.gomez@factory.com",
+    "phone": "+1 (555) 789-0123",
+    "joiningDate": "2024-02-18",
+    "status": "Active",
+    "photo": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=250",
+    "ppeCompliance": "88%",
+    "registeredFace": true
+  }
+]

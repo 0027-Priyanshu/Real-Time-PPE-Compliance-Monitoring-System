@@ -1,0 +1,22 @@
+# FastAPI Web Framework & Server
+fastapi>=0.110.0
+uvicorn[standard]>=0.28.0
+pydantic>=2.6.0
+pydantic-settings>=2.2.0
+
+# Deep Learning & Image Processing
+numpy>=1.26.0
+pillow>=10.2.0
+opencv-python-headless>=4.9.0
+ultralytics>=8.2.0
+
+# Biometrics & Facial Recognition
+insightface>=0.7.3
+onnxruntime>=1.17.0
+
+# Cloud & Networking
+requests>=2.31.0
+aiohttp>=3.9.0
+supabase>=2.3.0
+python-dotenv>=1.0.1
+loguru>=0.7.2

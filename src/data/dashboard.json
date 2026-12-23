@@ -1,0 +1,31 @@
+{
+  "stats": {
+    "totalEmployees": 142,
+    "registeredCameras": 16,
+    "workersDetectedToday": 98,
+    "safeWorkers": 86,
+    "unsafeWorkers": 12,
+    "compliancePercentage": 87.7
+  },
+  "compliancePieChart": {
+    "labels": ["Safe (Full PPE)", "Unsafe (Missing PPE)"],
+    "data": [86, 12]
+  },
+  "dailyViolationsBarChart": {
+    "labels": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "datasets": [
+      {
+        "label": "Helmet Violations",
+        "data": [4, 6, 2, 5, 3, 1, 2]
+      },
+      {
+        "label": "Safety Vest Violations",
+        "data": [2, 4, 3, 1, 4, 2, 0]
+      },
+      {
+        "label": "Safety Boots Violations",
+        "data": [1, 2, 0, 3, 1, 0, 1]
+      }
+    ]
+  }
+}

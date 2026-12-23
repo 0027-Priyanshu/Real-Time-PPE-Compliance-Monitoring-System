@@ -1,0 +1,62 @@
+[
+  {
+    "id": "CAM-01",
+    "name": "Warehouse Bay 3",
+    "location": "Warehouse Sector 4",
+    "type": "PTZ 4K Dome",
+    "status": "Online",
+    "ipAddress": "192.168.1.101",
+    "resolution": "3840x2160",
+    "fps": 30
+  },
+  {
+    "id": "CAM-02",
+    "name": "Welding Station Alpha",
+    "location": "Fabrication Yard",
+    "type": "Fixed Thermal AI",
+    "status": "Online",
+    "ipAddress": "192.168.1.102",
+    "resolution": "1920x1080",
+    "fps": 60
+  },
+  {
+    "id": "CAM-03",
+    "name": "Machining Line 2",
+    "location": "Heavy Workshop",
+    "type": "Wide Angle 4K",
+    "status": "Online",
+    "ipAddress": "192.168.1.103",
+    "resolution": "3840x2160",
+    "fps": 30
+  },
+  {
+    "id": "CAM-04",
+    "name": "Electrical Switchboard",
+    "location": "Transformer Room",
+    "type": "Explosion Proof Dome",
+    "status": "Maintenance",
+    "ipAddress": "192.168.1.104",
+    "resolution": "1920x1080",
+    "fps": 25
+  },
+  {
+    "id": "CAM-05",
+    "name": "Conveyor Belt Main",
+    "location": "Assembly Plant 1",
+    "type": "High-Speed Optical",
+    "status": "Online",
+    "ipAddress": "192.168.1.105",
+    "resolution": "2560x1440",
+    "fps": 60
+  },
+  {
+    "id": "CAM-06",
+    "name": "Chemical Store Entry",
+    "location": "Hazmat Sector B",
+    "type": "IR Night Vision",
+    "status": "Offline",
+    "ipAddress": "192.168.1.106",
+    "resolution": "1920x1080",
+    "fps": 30
+  }
+]

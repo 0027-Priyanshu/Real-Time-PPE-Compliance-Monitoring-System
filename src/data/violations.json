@@ -1,0 +1,67 @@
+[
+  {
+    "id": "VIO-8901",
+    "employeeId": "EMP-1003",
+    "employeeName": "David Miller",
+    "department": "Warehouse 4",
+    "location": "Bay 3 Loading Dock",
+    "missingPPE": ["Safety Helmet"],
+    "severity": "High",
+    "timestamp": "2026-08-07 09:42:15",
+    "status": "Open",
+    "camera": "CAM-01 (Warehouse)",
+    "snapshot": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&q=80&w=400"
+  },
+  {
+    "id": "VIO-8902",
+    "employeeId": "EMP-1005",
+    "employeeName": "Robert Chen",
+    "department": "Maintenance B",
+    "location": "Transformer Room 2",
+    "missingPPE": ["Safety Vest", "Safety Boots"],
+    "severity": "High",
+    "timestamp": "2026-08-07 09:15:30",
+    "status": "Pending",
+    "camera": "CAM-04 (Electric Hub)",
+    "snapshot": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&q=80&w=400"
+  },
+  {
+    "id": "VIO-8903",
+    "employeeId": "EMP-1007",
+    "employeeName": "Carlos Gomez",
+    "department": "Heavy Machining",
+    "location": "CNC Lathe Section",
+    "missingPPE": ["Safety Vest"],
+    "severity": "Medium",
+    "timestamp": "2026-08-07 08:30:10",
+    "status": "Open",
+    "camera": "CAM-03 (Machining)",
+    "snapshot": "https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&q=80&w=400"
+  },
+  {
+    "id": "VIO-8904",
+    "employeeId": "EMP-1002",
+    "employeeName": "Sarah Connor",
+    "department": "Fabrication Yard",
+    "location": "Welding Station A",
+    "missingPPE": ["Safety Boots"],
+    "severity": "Low",
+    "timestamp": "2026-08-06 16:50:00",
+    "status": "Resolved",
+    "camera": "CAM-02 (Fabrication)",
+    "snapshot": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&q=80&w=400"
+  },
+  {
+    "id": "VIO-8905",
+    "employeeId": "EMP-1001",
+    "employeeName": "Marcus Vance",
+    "department": "Assembly Line A",
+    "location": "Conveyor Belt 1",
+    "missingPPE": ["Safety Helmet"],
+    "severity": "Medium",
+    "timestamp": "2026-08-06 14:12:45",
+    "status": "Resolved",
+    "camera": "CAM-05 (Assembly)",
+    "snapshot": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&q=80&w=400"
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "summary": {
+    "totalScansMonth": 14250,
+    "avgCompliance": 91.4,
+    "totalViolationsMonth": 128,
+    "topViolatingPPE": "Safety Helmet"
+  },
+  "weeklyViolations": {
+    "labels": ["Week 1", "Week 2", "Week 3", "Week 4"],
+    "data": [45, 32, 28, 23]
+  },
+  "monthlyCompliance": {
+    "labels": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug"],
+    "data": [82, 85, 87, 86, 90, 92, 91, 94]
+  },
+  "departmentViolations": [
+    { "department": "Warehouse 4", "violations": 42, "compliance": "84%" },
+    { "department": "Maintenance B", "violations": 35, "compliance": "86%" },
+    { "department": "Heavy Machining", "violations": 24, "compliance": "90%" },
+    { "department": "Fabrication Yard", "violations": 18, "compliance": "93%" },
+    { "department": "Assembly Line A", "violations": 9, "compliance": "98%" }
+  ]
+}

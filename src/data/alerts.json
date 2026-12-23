@@ -1,0 +1,34 @@
+[
+  {
+    "id": "ALT-501",
+    "time": "Just now",
+    "type": "unsafe",
+    "employee": "David Miller",
+    "location": "Warehouse Bay 3",
+    "message": "Missing Safety Helmet detected on Camera 1"
+  },
+  {
+    "id": "ALT-502",
+    "time": "4 mins ago",
+    "type": "unsafe",
+    "employee": "Robert Chen",
+    "location": "Transformer Room 2",
+    "message": "Missing Safety Vest & Safety Boots on Camera 4"
+  },
+  {
+    "id": "ALT-503",
+    "time": "12 mins ago",
+    "type": "safe",
+    "employee": "Marcus Vance",
+    "location": "Assembly Line A",
+    "message": "Verified full PPE compliance (Helmet, Vest, Boots)"
+  },
+  {
+    "id": "ALT-504",
+    "time": "25 mins ago",
+    "type": "safe",
+    "employee": "Elena Rostova",
+    "location": "Chemical Processing",
+    "message": "Verified full PPE compliance (Helmet, Vest, Boots)"
+  }
+]
